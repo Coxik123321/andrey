@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "name": "Администратор",
+    "email": "admin",
+    "password": "12345",
+    "phone": "+7 (000) 000-00-00",
+    "role": "admin",
+    "created_at": "2025-11-18T17:13:20.644655"
+  },
+  {
+    "id": 2,
+    "name": "123",
+    "email": "123@gmail.com",
+    "password": "123",
+    "phone": "",
+    "role": "user",
+    "created_at": "2025-11-18T17:17:31.112900"
+  },
+  {
+    "id": 3,
+    "name": "а",
+    "email": "а",
+    "password": "hW8-uVm-4Zz-taS",
+    "phone": "",
+    "role": "user",
+    "created_at": "2025-11-18T18:00:21.906175"
+  },
+  {
+    "id": 4,
+    "name": "test",
+    "email": "test@test.com",
+    "password": "123",
+    "phone": "",
+    "role": "user",
+    "created_at": "2025-11-18T18:44:27.062147"
+  },
+  {
+    "id": 5,
+    "name": "sobaka",
+    "email": "sobaka@mail.ru",
+    "password": "sobaka",
+    "phone": "sobaka",
+    "role": "admin",
+    "created_at": "2025-11-21T14:52:56.029683"
+  },
+  {
+    "id": 6,
+    "name": "test",
+    "email": "test1@test.com",
+    "password": "12345",
+    "phone": "",
+    "role": "user",
+    "created_at": "2025-11-21T14:54:51.925424"
+  },
+  {
+    "id": 7,
+    "name": "Гарри Поттер",
+    "email": "potniy_harry@mail.com",
+    "password": "12345",
+    "phone": "",
+    "role": "user",
+    "created_at": "2025-11-21T16:43:21.826876"
+  }
+]

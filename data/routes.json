@@ -1,0 +1,80 @@
+[
+  {
+    "id": 1,
+    "departure": "Москва",
+    "arrival": "Казань",
+    "departure_time": "08:00",
+    "arrival_time": "14:00",
+    "duration": "6 часов",
+    "price": 700.0,
+    "bus_type": "Комфорт",
+    "seats": 45,
+    "image_url": "https://i.pinimg.com/736x/5f/d3/17/5fd3171d06365f2e6e162dc6ed17e6f7.jpg",
+    "route_date": "2025-06-15"
+  },
+  {
+    "id": 2,
+    "departure": "Москва",
+    "arrival": "Новосибирск",
+    "departure_time": "10:30",
+    "arrival_time": "16:30",
+    "duration": "6 часов",
+    "price": 550.0,
+    "bus_type": "Стандарт",
+    "seats": 50,
+    "image_url": "https://i.pinimg.com/736x/37/dc/90/37dc9090d492413c71362df73c601e16.jpg",
+    "route_date": "2025-06-16"
+  },
+  {
+    "id": 3,
+    "departure": "Москва",
+    "arrival": "Владивосток",
+    "departure_time": "11:11",
+    "arrival_time": "23:11",
+    "duration": "12",
+    "price": 5000.0,
+    "bus_type": "Стандарт",
+    "seats": 36,
+    "image_url": "https://i.pinimg.com/736x/3d/2e/13/3d2e13127cb3ba53af127cc517dda7f1.jpg",
+    "route_date": "2025-11-22"
+  },
+  {
+    "id": 4,
+    "departure": "Иркутск",
+    "arrival": "Тулун",
+    "departure_time": "06:10",
+    "arrival_time": "14:15",
+    "duration": "8 часов",
+    "price": 2500.0,
+    "bus_type": "Премиум",
+    "seats": 40,
+    "image_url": "https://i.pinimg.com/originals/6b/a2/8a/6ba28a57a978aa18e85204b4263c6dd8.jpg",
+    "route_date": "2025-11-30"
+  },
+  {
+    "id": 5,
+    "departure": "Братск",
+    "arrival": "Иркутск",
+    "departure_time": "04:20",
+    "arrival_time": "22:25",
+    "duration": "18 часов",
+    "price": 6000.0,
+    "bus_type": "Стандарт",
+    "seats": 40,
+    "image_url": "https://avatars.mds.yandex.net/i?id=c97ce8529773cc97f0b01ae218d04115_l-5161973-images-thumbs&n=13",
+    "route_date": "2025-11-30"
+  },
+  {
+    "id": 6,
+    "departure": "Иркутск",
+    "arrival": "Черемхово",
+    "departure_time": "18:20",
+    "arrival_time": "21:20",
+    "duration": "3 часа",
+    "price": 1500.0,
+    "bus_type": "Комфорт",
+    "seats": 45,
+    "image_url": "https://mosmedia-s3.aif.ru/vendor/obruchevskiymedia.ru/upload/medialibrary/a38/a38e43a76ebf67d8a8c0e2d8348bd817.jpg",
+    "route_date": "2025-11-23"
+  }
+]

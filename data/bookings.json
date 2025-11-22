@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "user_id": 1,
+    "route_id": 2,
+    "seat_number": 13,
+    "passenger_name": "12333",
+    "passenger_phone": "1234",
+    "passenger_email": "123",
+    "status": "confirmed",
+    "booking_date": "2025-11-18T19:32:23.389985",
+    "total_price": 550
+  },
+  {
+    "id": 2,
+    "user_id": 1,
+    "route_id": 3,
+    "seat_number": 13,
+    "passenger_name": "12333",
+    "passenger_phone": "1234",
+    "passenger_email": "123",
+    "status": "cancelled",
+    "booking_date": "2025-11-18T19:32:50.858476",
+    "total_price": 2000
+  },
+  {
+    "id": 3,
+    "user_id": 4,
+    "route_id": 2,
+    "seat_number": 15,
+    "passenger_name": "12333",
+    "passenger_phone": "1234",
+    "passenger_email": "123",
+    "status": "confirmed",
+    "booking_date": "2025-11-18T20:10:52.477203",
+    "total_price": 550
+  },
+  {
+    "id": 4,
+    "user_id": 4,
+    "route_id": 2,
+    "seat_number": 50,
+    "passenger_name": "12333",
+    "passenger_phone": "1234",
+    "passenger_email": "123",
+    "status": "confirmed",
+    "booking_date": "2025-11-18T21:04:07.208025",
+    "total_price": 550
+  },
+  {
+    "id": 5,
+    "user_id": 5,
+    "route_id": 1,
+    "seat_number": 22,
+    "passenger_name": "sobaka",
+    "passenger_phone": "1234",
+    "passenger_email": "1234",
+    "status": "confirmed",
+    "booking_date": "2025-11-21T14:54:10.075493",
+    "total_price": 700
+  },
+  {
+    "id": 6,
+    "user_id": 5,
+    "route_id": 4,
+    "seat_number": 23,
+    "passenger_name": "sobaka",
+    "passenger_phone": "1234",
+    "passenger_email": "1234",
+    "status": "confirmed",
+    "booking_date": "2025-11-21T14:54:18.102450",
+    "total_price": 2500
+  },
+  {
+    "id": 7,
+    "user_id": 6,
+    "route_id": 4,
+    "seat_number": 15,
+    "passenger_name": "sobaka",
+    "passenger_phone": "1234",
+    "passenger_email": "1234",
+    "status": "confirmed",
+    "booking_date": "2025-11-21T14:55:01.723060",
+    "total_price": 2500
+  },
+  {
+    "id": 8,
+    "user_id": 7,
+    "route_id": 1,
+    "seat_number": 15,
+    "passenger_name": "Михаил",
+    "passenger_phone": "9149087001",
+    "passenger_email": "saniklinks@gmail.com",
+    "status": "confirmed",
+    "booking_date": "2025-11-21T16:43:41.257778",
+    "total_price": 700
+  },
+  {
+    "id": 9,
+    "user_id": 7,
+    "route_id": 6,
+    "seat_number": 15,
+    "passenger_name": "Михаил",
+    "passenger_phone": "9149087001",
+    "passenger_email": "saniklinks@gmail.com",
+    "status": "confirmed",
+    "booking_date": "2025-11-21T16:43:47.889976",
+    "total_price": 1500
+  }
+]
