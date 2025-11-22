@@ -1,0 +1,510 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Туда-Сюда - продажа билетов на автобусы</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!--Шапка-->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo">
+                    <i class="fas fa-bus"></i> Туда-Сюда
+                </a>
+                <ul class="nav-links">
+                    <li><a href="#home">Главная</a></li>
+                    <li><a href="#about">О нас</a></li>
+                    <li><a href="#advantages">Преимущества</a></li>
+                    <li><a href="#blog">Блог</a></li>
+                    <li><a href="#contacts">Контакты</a></li>
+                     <li><a href="#profile" id="profile-link" style="display: none;">Личный кабинет</a></li>
+                </ul>
+                <div class="auth-buttons">
+                    <button class="btn btn-primary" id="login-btn">Войти</button>
+                    <button class="btn btn-outline" id="register-btn" style="opacity: 1; pointer-events: auto;">Регистрация</button>
+                    <button class="btn btn-primary" id="account-btn" style="display: none;">
+                        <i class="fas fa-user"></i> Личный кабинет
+                    </button>
+                    <button class="btn btn-outline" id="admin-btn" style="display: none;">
+                        <i class="fas fa-cog"></i> Админ-панель
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Херо -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Путешествуйте с комфортом</h1>
+                <p>Более 100 направлений по всей стране. Быстро, удобно и безопасно.</p>
+                <button class="btn btn-primary">Найти билеты</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Поисковая форма -->
+    <div class="container">
+        <form class="search-form" id="search-form">
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="departure">Откуда</label>
+                    <input type="text" id="departure" class="form-control" placeholder="Город отправления">
+                </div>
+                <div class="form-group">
+                    <label for="arrival">Куда</label>
+                    <input type="text" id="arrival" class="form-control" placeholder="Город прибытия">
+                </div>
+            </div>
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="date">Дата</label>
+                    <input type="date" id="date" class="form-control">
+                </div>
+                <div class="form-group">
+                    <label for="passengers">Пассажиры</label>
+                    <select id="passengers" class="form-control">
+                        <option value="1">1 пассажир</option>
+                        <option value="2">2 пассажира</option>
+                        <option value="3">3 пассажира</option>
+                        <option value="4">4 пассажира</option>
+                    </select>
+                </div>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Найти билеты</button>
+        </form>
+    </div>
+
+    <!-- Популярные маршруты -->
+    <section class="container">
+        <div class="section-title">
+            <h2>Популярные маршруты</h2>
+            <p>Самые востребованные направления среди наших клиентов</p>
+        </div>
+        <div class="routes-list" id="routes-list">
+        </div>
+    </section>
+
+ <!-- О нас -->
+<section class="container about-section" id="about">
+    <div class="section-header">
+        <h2>О нашей компании</h2>
+        <p>Узнайте больше о сервисе Туда-Сюда и нашей миссии</p>
+    </div>
+    <div class="about-content">
+        <div class="about-text">
+            <h3>Наша история</h3>
+            <p>Туда-Сюда - это современный сервис по продаже билетов на автобусы дальнего следования, который начал свою работу в 2010 году. За это время мы перевезли более 1 миллиона пассажиров и расширили свою сеть до 100 направлений по всей стране.</p>
+            <p>Наша миссия - сделать автобусные путешествия комфортными, доступными и безопасными для каждого. Мы постоянно работаем над улучшением сервиса и внедряем новые технологии для вашего удобства.</p>
+            <h3>Наши ценности</h3>
+            <ul>
+                <li>Клиентоориентированность</li>
+                <li>Надежность и безопасность</li>
+                <li>Инновации в обслуживании</li>
+                <li>Доступные цены для всех</li>
+            </ul>
+        </div>
+        <div class="about-image">
+            <img src="img/auto.jpg" alt="Наш автобусный парк">
+        </div>
+    </div>
+</section>
+
+    <!-- Наши преимущества -->
+    <section class="container advantages-section" id="advantages">
+        <div class="section-header">
+            <h2>Наши преимущества</h2>
+            <p>Почему пассажиры выбирают именно нас</p>
+        </div>
+        <div class="advantages-grid">
+            <div class="advantage-card">
+                <div class="advantage-icon">
+                    <i class="fas fa-bolt"></i>
+                </div>
+                <h3>Быстрое бронирование</h3>
+                <p>Покупка билета занимает менее 2 минут благодаря удобному интерфейсу</p>
+            </div>
+            <div class="advantage-card">
+                <div class="advantage-icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <h3>Безопасность</h3>
+                <p>Все автобусы проходят регулярный технический осмотр</p>
+            </div>
+            <div class="advantage-card">
+                <div class="advantage-icon">
+                    <i class="fas fa-percentage"></i>
+                </div>
+                <h3>Гибкая система скидок</h3>
+                <p>Скидки для студентов, пенсионеров и постоянных клиентов</p>
+            </div>
+            <div class="advantage-card">
+                <div class="advantage-icon">
+                    <i class="fas fa-headset"></i>
+                </div>
+                <h3>Поддержка 24/7</h3>
+                <p>Круглосуточная служба поддержки готова ответить на ваши вопросы</p>
+            </div>
+        </div>
+    </section>
+
+   <!-- Блок блога -->
+<section class="container blog-section" id="blog">
+  <div class="section-header">
+    <h2>Полезные статьи</h2>
+    <p>Советы и новости для путешественников</p>
+  </div>
+  <div class="blog-grid">
+        <div class="blog-card">
+            <div class="blog-image" style="background-image: url('img/12.jpg')"></div>
+            <div class="blog-content">
+                <div class="blog-date">15 июня 2025</div>
+                <h3>Как подготовиться к длительной поездке на автобусе</h3>
+                <p class="blog-excerpt">Полезные советы для комфортного путешествия на дальние расстояния. Узнайте, что взять с собой и как организовать пространство вокруг себя.</p>
+                <div class="blog-footer">
+                    <a href="#" class="btn btn-primary">Читать далее</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="blog-card">
+            <div class="blog-image" style="background-image: url('img/123.jpg')"></div>
+            <div class="blog-content">
+                <div class="blog-date">10 июня 2025</div>
+                <h3>Топ 5 самых живописных маршрутов этого лета</h3>
+                <p class="blog-excerpt">Подборка самых красивых дорог, которые стоит проехать на автобусе. Горные серпантины, прибрежные трассы и лесные дороги.</p>
+                <div class="blog-footer">
+                    <a href="#" class="btn btn-primary">Читать далее</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="blog-card">
+            <div class="blog-image" style="background-image: url('img/13.jpg')"></div>
+            <div class="blog-content">
+                <div class="blog-date">5 июня 2025</div>
+                <h3>Новые правила перевозки багажа в 2025 году</h3>
+                <p class="blog-excerpt">Все, что нужно знать об изменениях в правилах провоза багажа. Размеры, вес и список запрещенных предметов.</p>
+                <div class="blog-footer">
+                    <a href="#" class="btn btn-primary">Читать далее</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Видеоинструкция -->
+    <section class="container video-section">
+        <div class="section-header">
+            <h2>Как купить билет за 2 минуты</h2>
+            <p>Видеоинструкция по использованию нашего сервиса</p>
+        </div>
+        <div class="video-container">
+            <iframe src="img/1.mp4" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section class="container contact-section" id="contacts">
+        <div class="section-header">
+            <h2>Наши контакты</h2>
+            <p>Свяжитесь с нами любым удобным способом</p>
+        </div>
+        <div class="contact-grid">
+            <div class="contact-card">
+                <div class="contact-icon">
+                    <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <h3>Адрес</h3>
+                <p>г. Москва, ул. Пушкина, Колотушкина, окно 2</p>
+            </div>
+            <div class="contact-card">
+                <div class="contact-icon">
+                    <i class="fas fa-phone-alt"></i>
+                </div>
+                <h3>Телефон</h3>
+                <p>+7 (800) 123-45-67</p>
+                <p>+7 (495) 123-45-67</p>
+            </div>
+            <div class="contact-card">
+                <div class="contact-icon">
+                    <i class="fas fa-envelope"></i>
+                </div>
+                <h3>Email</h3>
+                <p>gde@garazh.ru</p>
+                <p>support@bustickets.ru</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Туда-Сюда</h3>
+                    <p>Сервис по продаже билетов на автобусы дальнего следования. Более 100 направлений по всей стране.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Компания</h3>
+                    <ul class="footer-links">
+                        <li><a href="#about">О нас</a></li>
+                        <li><a href="#">Новости</a></li>
+                        <li><a href="#">Карьера</a></li>
+                        <li><a href="#">Партнерам</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Информация</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Помощь</a></li>
+                        <li><a href="#">Правила перевозки</a></li>
+                        <li><a href="#">Возврат билетов</a></li>
+                        <li><a href="#contacts">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Контакты</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-phone"></i> +7 (950) 093-47-32</li>
+                        <li><i class="fas fa-envelope"></i> gde@garazh.ru</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Иркутск, ул. Пушкина д. Колотушкина</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 Туда-Сюда. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальные окна -->
+<!-- Логин -->
+<div class="modal" id="auth-modal">
+    <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <div class="auth-tabs">
+            <div class="auth-tab active" data-tab="login">Вход</div>
+            <div class="auth-tab" data-tab="register">Регистрация</div>
+        </div>
+        
+        <div id="login-form" class="auth-form active">
+            <div class="form-group">
+                <label for="auth-email">Email</label>
+                <input type="email" id="auth-email" class="form-control" required>
+            </div>
+            <div class="form-group">
+                <label for="auth-password">Пароль</label>
+                <input type="password" id="auth-password" class="form-control" required>
+            </div>
+            <button class="btn btn-primary btn-block" id="login-submit">Войти</button>
+        </div>
+        
+        <div id="register-form" class="auth-form">
+            <div class="form-group">
+                <label for="reg-name">Имя</label>
+                <input type="text" id="reg-name" class="form-control" required>
+            </div>
+            <div class="form-group">
+                <label for="reg-email">Email</label>
+                <input type="email" id="reg-email" class="form-control" required>
+            </div>
+            <div class="form-group">
+                <label for="reg-password">Пароль</label>
+                <input type="password" id="reg-password" class="form-control" required>
+            </div>
+            <div class="form-group">
+                <label for="reg-confirm">Подтвердите пароль</label>
+                <input type="password" id="reg-confirm" class="form-control" required>
+            </div>
+            <button class="btn btn-primary btn-block" id="register-submit">Зарегистрироваться</button>
+        </div>
+    </div>
+</div>
+
+    <!-- Бронирование -->
+    <div class="modal" id="booking-modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h3 class="modal-title">Бронирование места</h3>
+            
+            <div class="booking-container">
+                <div class="booking-form">
+                    <div class="form-group">
+                        <label>Маршрут</label>
+                        <p id="booking-route">Москва → Санкт-Петербург</p>
+                    </div>
+                    <div class="form-group">
+                        <label>Дата и время</label>
+                        <p id="booking-time">15 июня 2025, 08:00</p>
+                    </div>
+                    <div class="form-group">
+                        <label>Цена</label>
+                        <p id="booking-price">1 500 ₽</p>
+                    </div>
+                    <div class="form-group">
+                        <label for="passenger-name">Имя пассажира</label>
+                        <input type="text" id="passenger-name" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="passenger-phone">Телефон</label>
+                        <input type="tel" id="passenger-phone" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="passenger-email">Email</label>
+                        <input type="email" id="passenger-email" class="form-control" required>
+                    </div>
+                    <button class="btn btn-primary btn-block" id="confirm-booking">Подтвердить бронирование</button>
+                </div>
+                
+                <div class="bus-layout">
+                    <h4>Выберите место</h4>
+                    <div class="seats-grid" id="seats-container">
+                    </div>
+                    <div class="bus-legends">
+                        <div class="legend-item">
+                            <div class="legend-color" style="background-color: #e0e0e0;"></div>
+                            <span>Свободно</span>
+                        </div>
+                        <div class="legend-item">
+                            <div class="legend-color" style="background-color: #4a6bff;"></div>
+                            <span>Выбрано</span>
+                        </div>
+                        <div class="legend-item">
+                            <div class="legend-color" style="background-color: #ff6b6b;"></div>
+                            <span>Занято</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+<div class="modal" id="account-modal">
+  <div class="modal-content account-modal-content">
+    <span class="close-modal" id="close-account-modal">&times;</span>
+        <div class="account-header">
+            <div class="user-avatar">
+                <img src="img/avatar.jpg" alt="Аватар" id="account-avatar">
+            </div>
+            <div class="user-info">
+                <h3 id="account-username">Иван Иванов</h3>
+                <p id="account-email">user@example.com</p>
+                <button class="btn btn-outline logout-btn">Выйти</button>
+            </div>
+         </div>
+
+        <div class="account-tabs">
+            <button class="account-tab active" data-tab="trips">Мои поездки</button>
+            <button class="account-tab" data-tab="profile">Профиль</button>
+            <button class="account-tab" data-tab="payment">Оплата</button>
+        </div>
+
+         <div class="tab-content active" id="trips-tab">
+            <h4>Предстоящие поездки</h4>
+        <div class="trips-list" id="upcoming-trips"></div>
+      
+      <h4>История поездок</h4>
+      <div class="trips-list" id="past-trips"></div>
+    </div>
+
+    <div class="tab-content" id="profile-tab">
+      <form id="profile-form">
+        <div class="form-group">
+          <label>ФИО</label>
+          <input type="text" id="profile-name" class="form-control" required>
+        </div>
+        <div class="form-group">
+          <label>Телефон</label>
+          <input type="tel" id="profile-phone" class="form-control">
+        </div>
+        <button type="submit" class="btn btn-primary">Сохранить</button>
+      </form>
+    </div>
+
+    <div class="tab-content" id="payment-tab">
+      <div class="payment-methods" id="payment-methods">
+        <div class="payment-card">
+          <i class="fab fa-cc-visa"></i>
+          <span>•••• •••• •••• 4242</span>
+          <button class="btn btn-outline remove-card">Удалить</button>
+        </div>
+      </div>
+      <button class="btn btn-primary" id="add-card-btn">
+        <i class="fas fa-plus"></i> Добавить карту
+      </button>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="news-modal">
+  <div class="modal-content news-modal-content">
+    <span class="close-modal">&times;</span>
+    <div class="news-modal-header">
+      <img src="" alt="" id="news-modal-image" class="news-modal-image">
+      <div class="news-meta">
+        <span id="news-modal-date" class="news-date"></span>
+        <span id="news-modal-category" class="news-category"></span>
+      </div>
+    </div>
+    <div class="news-modal-body">
+      <h2 id="news-modal-title"></h2>
+      <div id="news-modal-content" class="news-content"></div>
+    </div>
+    <div class="news-modal-footer">
+      <button class="btn btn-primary" id="share-news">
+        <i class="fas fa-share-alt"></i> Поделиться
+      </button>
+    </div>
+  </div>
+</div>
+
+    <script src="js/script.js"></script>
+
+<!-- Модальное окно добавления карты -->
+<div class="modal" id="add-card-modal">
+    <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <h2>Добавить банковскую карту</h2>
+        <form id="add-card-form">
+            <div class="form-group">
+                <label>Номер карты</label>
+                <input type="text" id="card-number" class="form-control" placeholder="1234 5678 9012 3456" maxlength="19" required>
+            </div>
+            <div class="form-group">
+                <label>Держатель карты</label>
+                <input type="text" id="card-holder" class="form-control" placeholder="IVAN IVANOV" required>
+            </div>
+            <div class="form-row">
+                <div class="form-group">
+                    <label>Срок действия</label>
+                    <input type="text" id="card-expiry" class="form-control" placeholder="MM/YY" maxlength="5" required>
+                </div>
+                <div class="form-group">
+                    <label>CVV</label>
+                    <input type="text" id="card-cvv" class="form-control" placeholder="123" maxlength="3" required>
+                </div>
+            </div>
+            <div class="form-actions">
+                <button type="button" class="btn btn-outline" id="cancel-add-card">Отмена</button>
+                <button type="submit" class="btn btn-primary">Добавить карту</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+</body>
+</html>
